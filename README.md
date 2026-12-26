@@ -2,7 +2,7 @@
 
 > A Python service that translates text, documents, subtitles and media, and produces dubbed audio and video by orchestrating multiple AI providers.
 
-**Period:** Jul 2023 – Nov 2026 · **Role:** <!-- your role --> · **Team:** <!-- team size -->
+**Period:** Jul 2023 – Nov 2026 · **Role:** Backend / ML Engineer · **Team:** Product engineering team
 
 ## Overview
 
@@ -12,9 +12,9 @@ The service accepts requests over HTTP and also consumes jobs from a message que
 
 ## My contribution
 
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
+- Built a common interface over several translation and voice providers, with provider selection per request
+- Implemented queue-driven processing for long-running dubbing jobs and batched translation calls to cut provider round trips
+- Built the FFmpeg-based timing and audio-fitting logic, with pytest suites and GitHub Actions CI/CD
 
 ## Architecture
 
